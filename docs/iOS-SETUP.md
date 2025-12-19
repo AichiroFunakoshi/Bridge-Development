@@ -190,7 +190,7 @@ cd ../..
 
 ## ディレクトリ構造
 
-```
+```text
 Bridge-Development/
 ├── ios/                      # iOS ネイティブプロジェクト
 │   └── App/
