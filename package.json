@@ -1,0 +1,42 @@
+{
+  "name": "bridge-translator-ios",
+  "version": "4.1.0",
+  "description": "Bridge - Real-time Japanese-English Voice Translator (iOS Native App)",
+  "main": "index.html",
+  "scripts": {
+    "install:ios": "npx cap add ios",
+    "sync": "npx cap sync",
+    "sync:ios": "npx cap sync ios",
+    "open:ios": "npx cap open ios",
+    "build:ios": "npx cap sync ios && npx cap open ios",
+    "clean": "npx cap sync --inline"
+  },
+  "keywords": [
+    "translator",
+    "voice",
+    "ios",
+    "capacitor",
+    "pwa",
+    "japanese",
+    "english",
+    "openai",
+    "gpt"
+  ],
+  "author": "Aichiro Funakoshi",
+  "license": "MIT",
+  "dependencies": {
+    "@capacitor/core": "^5.7.0",
+    "@capacitor/ios": "^5.7.0",
+    "@capacitor/status-bar": "^5.0.7",
+    "@capacitor/keyboard": "^5.0.8",
+    "@capacitor/haptics": "^5.0.7",
+    "@capacitor/splash-screen": "^5.0.7"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^5.7.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AichiroFunakoshi/Bridge-Development.git"
+  }
+}
